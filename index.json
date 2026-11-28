@@ -5193,6 +5193,59 @@
       ]
     },
     {
+      "key": "virtual-model-router",
+      "name": "Virtual Model Router",
+      "icon": "text:VR",
+      "iconFile": {
+        "path": "plugins/tasks/virtual-model-router/icon.svg",
+        "sha256": "7dcebfe6a0c920234f11bfeef98ac42226b100d86f7a9ad09ffa36824ac3e36b"
+      },
+      "description": {
+        "en": "Route virtual model groups and pass through real models across Chat, Responses and Anthropic Messages using New API protocol converters.",
+        "zh": "通过 New API 协议转换器，为 Chat、Responses 和 Anthropic Messages 提供统一的虚拟模型路由及真实模型直通。"
+      },
+      "routes": [],
+      "usageSchema": null,
+      "usageExamples": null,
+      "usageProfiles": null,
+      "models": [
+        "auto-code"
+      ],
+      "task": false,
+      "provider": true,
+      "transform": false,
+      "latest": "0.4.1",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "path": "plugins/tasks/virtual-model-router/0.4.1/plugin.js",
+          "sha256": "0325c5a321c00bc4e2fb342ab8aaa8f099940e3c4d44e25bf3e68f1cb4ed5176",
+          "minApiVersion": 1,
+          "kind": "task",
+          "readme": {
+            "path": "plugins/tasks/virtual-model-router/README.md",
+            "sha256": "08b96015f2d71202cf9ce7b73a81dcabaf099acb6afc0fc7efb4faae70ace450",
+            "translations": {
+              "zh-CN": {
+                "path": "plugins/tasks/virtual-model-router/README.zh-CN.md",
+                "sha256": "6be379185695372da41571b84b1d546892da803d25ab7a39273bff7f5360e930"
+              }
+            }
+          },
+          "changelog": {
+            "path": "plugins/tasks/virtual-model-router/0.4.1/CHANGELOG.md",
+            "sha256": "a57d8e47a213456ba88ef01b688b53bb548f9fecf020f9ecc5911067942f5b0f",
+            "translations": {
+              "zh-CN": {
+                "path": "plugins/tasks/virtual-model-router/0.4.1/CHANGELOG.zh-CN.md",
+                "sha256": "edcc32e133222b1476467e1fbd07a5b8d10390742cf66b590ff72e64767d80c2"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
       "key": "xai",
       "name": "xAI",
       "icon": "XAI",
